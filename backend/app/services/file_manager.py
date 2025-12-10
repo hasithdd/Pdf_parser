@@ -3,11 +3,6 @@ def create_paper_folder():
     pass
 
 
-def _save_upload():
-    ## save uploaded file to disk
-    pass
-
-
 def save_pdf_file():
     ## save pdf file
     pass
@@ -25,4 +20,9 @@ def save_summary():
 
 def load_summary():
     ## load summary from disk
+    pass
+
+
+def load_text():
+    ## load text from disk
     pass
